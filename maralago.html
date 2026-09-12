@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mar-a-Lago Muses &mdash; Lookmaxxed</title>
+  <script src="p5.min.js"></script>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #1a0824;
+      overflow: hidden;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+    }
+    #canvas-holder {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .nav {
+      position: fixed;
+      top: 14px;
+      left: 16px;
+      color: rgba(255, 255, 255, 0.55);
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      user-select: none;
+    }
+    .nav a { color: #ffcf5a; text-decoration: none; }
+    .nav a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="nav"><a href="index.html">&larr; neon muses</a></div>
+  <div id="canvas-holder"></div>
+  <script src="maralago.js"></script>
+</body>
+</html>

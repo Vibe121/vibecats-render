@@ -19,6 +19,17 @@
       align-items: center;
       min-height: 100vh;
     }
+    .nav {
+      position: fixed;
+      top: 14px;
+      right: 16px;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      user-select: none;
+    }
+    .nav a { color: #ffcf5a; text-decoration: none; }
+    .nav a:hover { text-decoration: underline; }
     .hint {
       position: fixed;
       bottom: 14px;
@@ -34,6 +45,7 @@
   </style>
 </head>
 <body>
+  <div class="nav"><a href="maralago.html">mar-a-lago muses &rarr;</a></div>
   <div id="canvas-holder"></div>
   <div class="hint">click &middot; reshuffle the muse</div>
   <script src="sketch.js"></script>

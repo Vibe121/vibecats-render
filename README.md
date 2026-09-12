@@ -25,6 +25,31 @@ Each composition layers:
 The "neon" glow comes from pushing the 2D canvas `shadowBlur` so every stroke
 blooms into soft light against a near-black, slightly warm background.
 
+## Mar-a-Lago Muses — Lookmaxxed (women only)
+
+A second sketch, `maralago.html`, riffs on the "Mar-a-Lago face" look and the
+looksmaxxing rating culture around it. Every muse is a woman rendered
+front-on with:
+
+- **Deep bronze tan and heavy contour**, with hollowed cheeks and glossy
+  highlights on the forehead, nose and chin.
+- **Filler everywhere** — overlined, overfilled, high-gloss lips and
+  plumped malar cheeks, both randomised per muse.
+- **Lash extensions, winged liner and laminated high-arch brows**, with an
+  always-positive canthal tilt.
+- **A high-volume blonde blowout** of glowing strands framing the face, gold
+  hoops and a diamond pendant.
+- **A looksmaxxing "report" overlay** — facial-thirds guides, canthal-tilt
+  rays, bizygomatic brackets, filler readouts and a Palm Beach score that,
+  by design, never drops below the high eights.
+
+<p align="center">
+  <img src="preview-maralago.png" width="60%" alt="Mar-a-Lago muse with lookmaxx report overlay" />
+</p>
+
+Open `maralago.html` (or follow the link at the top of the main page).
+**Click** or **Space** for a new muse, **G** toggles the overlay, **S** saves.
+
 ## Run it
 
 It's a single self-contained sketch — no build step.
@@ -48,4 +73,6 @@ Or just open `index.html` directly in a browser.
 | File | Purpose |
 | --- | --- |
 | `index.html` | Page shell, loads p5.js and the sketch |
-| `sketch.js` | All generative art logic |
+| `sketch.js` | Neon Muses generative art logic |
+| `maralago.html` | Page shell for the Mar-a-Lago Muses sketch |
+| `maralago.js` | Mar-a-Lago Muses portrait, hair, jewellery and lookmaxx HUD |
