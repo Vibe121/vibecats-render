@@ -27,7 +27,7 @@ blooms into soft light against a near-black, slightly warm background.
 
 ## Mar-a-Lago Muses — Lookmaxxed (women only)
 
-A second sketch, `maralago.html`, riffs on the "Mar-a-Lago face" look and the
+The same art file has a second mode — press **M** — that riffs on the "Mar-a-Lago face" look and the
 looksmaxxing rating culture around it. Every muse is a woman rendered
 front-on with:
 
@@ -47,8 +47,9 @@ front-on with:
   <img src="preview-maralago.png" width="60%" alt="Mar-a-Lago muse with lookmaxx report overlay" />
 </p>
 
-Open `maralago.html` (or follow the link at the top of the main page).
-**Click** or **Space** for a new muse, **G** toggles the overlay, **S** saves.
+Press **M** to switch between the two muses (or open `index.html#maralago`
+to start there). **Click** or **Space** for a new muse, **G** toggles the
+overlay, **S** saves.
 
 ## Run it
 
@@ -65,7 +66,9 @@ Or just open `index.html` directly in a browser.
 ## Interaction
 
 - **Click** or press **Space** — reshuffle the muse: a new palette, mandala
-  and hair flow.
+  and hair flow (or a new Mar-a-Lago muse).
+- **M** — switch between Neon Muses and Mar-a-Lago Muses.
+- **G** — toggle the lookmaxx overlay (Mar-a-Lago mode).
 - **S** — save the current frame as a PNG.
 
 ## Files
@@ -73,6 +76,4 @@ Or just open `index.html` directly in a browser.
 | File | Purpose |
 | --- | --- |
 | `index.html` | Page shell, loads p5.js and the sketch |
-| `sketch.js` | Neon Muses generative art logic |
-| `maralago.html` | Page shell for the Mar-a-Lago Muses sketch |
-| `maralago.js` | Mar-a-Lago Muses portrait, hair, jewellery and lookmaxx HUD |
+| `sketch.js` | All generative art logic — both the Neon Muses and Mar-a-Lago Muses modes |
